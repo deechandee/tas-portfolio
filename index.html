@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAS | Digital Products, AI Systems &amp; Growth Portfolio</title>
+  <meta name="description" content="TAS — Full-stack digital product studio specializing in Websites, Apps, Automations, Systems, AI Video Creation, Social Media, SEO, and GEO.">
+  
+  <!-- Font Imports -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Luminous Scroll Progress Laser -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Custom Premium Cursor -->
+  <div class="custom-cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-circle">
+      <span class="cursor-text">VIEW</span>
+    </div>
+  </div>
+
+  <!-- Minimalist Snapping Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-bg-top"></div>
+    <div class="preloader-bg-bottom"></div>
+    <div class="preloader-wrap">
+      <div class="preloader-logo">TAS</div>
+      <div class="preloader-bar-container">
+        <div class="preloader-bar"></div>
+      </div>
+      <div class="preloader-status">
+        <span class="preloader-percentage">00</span>%
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="main-header">
+    <a href="#hero" class="logo" aria-label="TAS Home">TAS<span class="logo-dot">.</span></a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#hero" class="nav-link">ORIGIN</a>
+      <a href="#story" class="nav-link">AUTHORITY</a>
+      <a href="#services" class="nav-link">CAPABILITIES</a>
+      <a href="#portfolio" class="nav-link">PORTFOLIO</a>
+      <a href="#tech-stack" class="nav-link">TECH STACK</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#portfolio" class="cta-btn magnetic-btn">EXPLORE WORK</a>
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <a href="#hero" class="mobile-nav-link">00 / ORIGIN</a>
+      <a href="#story" class="mobile-nav-link">01 / AUTHORITY</a>
+      <a href="#services" class="mobile-nav-link">02 / CAPABILITIES</a>
+      <a href="#portfolio" class="mobile-nav-link">03 / PORTFOLIO</a>
+      <a href="#tech-stack" class="mobile-nav-link">04 / TECH STACK</a>
+      <a href="#footer" class="mobile-nav-link">05 / CONTACT</a>
+    </div>
+  </div>
+
+  <!-- Smooth Scroll Wrapper for Lenis -->
+  <div id="scroll-wrapper">
+    
+    <!-- Hero Section — Pure Monumental TAS Zoom-Through -->
+    <section id="hero" class="hero-section">
+      <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+      <div class="hero-background-glow"></div>
+      <div class="hero-aura-ring" aria-hidden="true"></div>
+      <div class="hero-container">
+        <h1 class="hero-title" id="hero-title-text">TAS</h1>
+        <p class="hero-tagline">APEX OF DIGITAL DOMINANCE · PRODUCT &amp; AI STUDIO</p>
+        <div class="hero-scroll-indicator">
+          <span>SCROLL TO BEGIN</span>
+          <div class="arrow-down"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authority / Story Section (Scroll-Pinned Word Reveal) -->
+    <section id="story" class="story-section">
+      <div class="story-container">
+        <div class="story-pinned-content">
+          <span class="section-label">01 / THE CONVICTION</span>
+          <p class="reveal-text" id="reveal-paragraph">
+            WE ARCHITECT FULL-STACK PRODUCTS, AUTONOMOUS AI SYSTEMS, AND MARKET DOMINANCE. FROM CUSTOM WEBSITES AND APPS TO AI VIDEO, SOCIAL SCALE, SEO AND GEO — BUILT FOR THOSE WHO LEAD.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities Showcase Section (Horizontal Scroll — All 8 Categories) -->
+    <section id="services" class="services-section">
+      <!-- Transparent Walking Cosmic Human Silhouette -->
+      <div class="robo-character-container" aria-hidden="true">
+        <svg viewBox="-60 -130 120 260" width="100%" height="100%" class="robo-svg">
+          <defs>
+            <mask id="human-silhouette-mask">
+              <rect x="-60" y="-130" width="120" height="260" fill="#000000" />
+              <g stroke="#ffffff" stroke-linecap="round" fill="#ffffff">
+                <!-- Left Arm (Back) -->
+                <g class="joint shoulder-left" transform="translate(-8, -68)" style="transform-origin: 0px 0px;">
+                  <line class="limb upper-arm-left" x1="0" y1="0" x2="0" y2="36" stroke-width="8.5" stroke="#909090" />
+                  <g class="joint elbow-left" transform="translate(0, 36)" style="transform-origin: 0px 0px;">
+                    <line class="limb lower-arm-left" x1="0" y1="0" x2="0" y2="32" stroke-width="7" stroke="#909090" />
+                  </g>
+                </g>
+
+                <!-- Left Leg (Back) -->
+                <g class="joint hip-left" transform="translate(-6, 8)" style="transform-origin: 0px 0px;">
+                  <line class="limb thigh-left" x1="0" y1="0" x2="0" y2="55" stroke-width="13" stroke="#909090" />
+                  <g class="joint knee-left" transform="translate(0, 55)" style="transform-origin: 0px 0px;">
+                    <line class="limb shin-left" x1="0" y1="0" x2="0" y2="50" stroke-width="10" stroke="#909090" />
+                    <line class="limb foot-left" x1="0" y1="50" x2="14" y2="50" stroke-width="8" stroke="#909090" />
+                  </g>
+                </g>
+
+                <!-- Torso / Spine & Body Contours -->
+                <line class="limb spine" x1="0" y1="-78" x2="0" y2="8" stroke-width="18" stroke="#ffffff" />
+                <rect class="chest" x="-12" y="-72" width="24" height="42" rx="8" fill="#ffffff" stroke="#ffffff" stroke-width="2" />
+                <rect class="pelvis" x="-9" y="-14" width="18" height="24" rx="5" fill="#ffffff" stroke="#ffffff" stroke-width="2" />
+                
+                <!-- Right Leg (Front) -->
+                <g class="joint hip-right" transform="translate(6, 8)" style="transform-origin: 0px 0px;">
+                  <line class="limb thigh-right" x1="0" y1="0" x2="0" y2="55" stroke-width="14" stroke="#ffffff" />
+                  <g class="joint knee-right" transform="translate(0, 55)" style="transform-origin: 0px 0px;">
+                    <line class="limb shin-right" x1="0" y1="0" x2="0" y2="50" stroke-width="11" stroke="#ffffff" />
+                    <line class="limb foot-right" x1="0" y1="50" x2="14" y2="50" stroke-width="8.5" stroke="#ffffff" />
+                  </g>
+                </g>
+
+                <!-- Right Arm (Front) -->
+                <g class="joint shoulder-right" transform="translate(8, -68)" style="transform-origin: 0px 0px;">
+                  <line class="limb upper-arm-right" x1="0" y1="0" x2="0" y2="36" stroke-width="9.5" stroke="#ffffff" />
+                  <g class="joint elbow-right" transform="translate(0, 36)" style="transform-origin: 0px 0px;">
+                    <line class="limb lower-arm-right" x1="0" y1="0" x2="0" y2="32" stroke-width="8" stroke="#ffffff" />
+                  </g>
+                </g>
+
+                <!-- Neck & Head -->
+                <g class="joint neck" transform="translate(0, -78)">
+                  <line class="limb neck-line" x1="0" y1="0" x2="0" y2="-14" stroke-width="8" stroke="#ffffff" />
+                  <g class="joint head" transform="translate(0, -14)" style="transform-origin: 0px -15px;">
+                    <circle cx="0" cy="-15" r="14" fill="#ffffff" stroke="#ffffff" stroke-width="2" />
+                    <path class="visor" d="M -6 -15 L 6 -15" stroke="#000000" stroke-width="4" stroke-linecap="round" />
+                  </g>
+                </g>
+              </g>
+            </mask>
+          </defs>
+          
+          <g mask="url(#human-silhouette-mask)">
+            <image href="cosmic_texture.png" x="-80" y="-140" width="160" height="280" preserveAspectRatio="xMidYMid slice" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Horizontal Travel Progress Indicator -->
+      <div class="services-progress-hud" aria-hidden="true">
+        <span class="hud-label">DISCIPLINES</span>
+        <div class="hud-bar-track">
+          <div class="hud-bar-fill" id="services-hud-fill"></div>
+        </div>
+        <span class="hud-step" id="services-hud-step">00 / 08</span>
+      </div>
+
+      <div class="services-track">
+        
+        <!-- Panel 0: Intro + Quick Jump to All 8 Categories -->
+        <div class="service-panel panel-intro">
+          <div class="panel-content panel-intro-content">
+            <span class="section-label">02 / CAPABILITIES</span>
+            <h2 class="panel-title">8 DISCIPLINES.<br><span class="accent-text">ONE ENGINE.</span></h2>
+            <p class="panel-desc">Every product in our portfolio combines elite software engineering, AI automation, and multi-market search authority. Scroll horizontally or click any discipline to jump straight to its builds.</p>
+            <div class="capability-jump-pills" id="capability-jump-pills">
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="website">Website</button>
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="apps">Apps</button>
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="automations">Automations</button>
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="systems">Systems</button>
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="ai-video-creation">AI Video Creation</button>
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="social-media">Social Media</button>
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="seo">SEO</button>
+              <button type="button" class="cap-jump-pill magnetic-btn" data-jump-cat="geo">GEO</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 1: Website & Apps -->
+        <div class="service-panel">
+          <div class="panel-dual-grid">
+            <article class="capability-card spotlight-card" data-jump-cat="website">
+              <div class="cap-card-top">
+                <span class="cap-num">01</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">WEBSITE</h3>
+              <p class="panel-card-desc">Bespoke corporate storefronts, bilingual luxury e-commerce platforms, and interactive editorial experiences crafted for speed and conversion.</p>
+              <ul class="panel-features">
+                <li>Next.js, React, Laravel &amp; Semantic HTML5</li>
+                <li>Bilingual &amp; Trilingual i18n (EN / AR / SI / TA)</li>
+                <li>GSAP, Lenis &amp; 3D Spline Motion Craft</li>
+              </ul>
+            </article>
+
+            <article class="capability-card spotlight-card" data-jump-cat="apps">
+              <div class="cap-card-top">
+                <span class="cap-num">02</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">APPS</h3>
+              <p class="panel-card-desc">Interactive full-stack web applications, geospatial map tools, live telemetry dashboards, and mobile-ready REST API architectures.</p>
+              <ul class="panel-features">
+                <li>Interactive Leaflet Maps &amp; QR Generators</li>
+                <li>Real-Time FastAPI &amp; Express Dashboards</li>
+                <li>Mobile REST APIs &amp; Secure Auth Flows</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 2: Automations & Systems -->
+        <div class="service-panel">
+          <div class="panel-dual-grid">
+            <article class="capability-card spotlight-card" data-jump-cat="automations">
+              <div class="cap-card-top">
+                <span class="cap-num">03</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">AUTOMATIONS</h3>
+              <p class="panel-card-desc">Autonomous trading signal engines, scheduled Telegram bots, dynamic PDF watermarking, and hands-free CI/CD deployment workflows.</p>
+              <ul class="panel-features">
+                <li>Time-Gated Quantitative Signal &amp; Alert Bots</li>
+                <li>Automated PDF Generation &amp; Expiring Delivery</li>
+                <li>GitHub Actions, Docker &amp; News-Event Filters</li>
+              </ul>
+            </article>
+
+            <article class="capability-card spotlight-card" data-jump-cat="systems">
+              <div class="cap-card-top">
+                <span class="cap-num">04</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">SYSTEMS</h3>
+              <p class="panel-card-desc">Mission-critical LMS platforms, RBAC admin control planes, real-time spot-price streams, and multi-gateway digital commerce infrastructure.</p>
+              <ul class="panel-features">
+                <li>Role-Based Admin Suites (Filament 5 &amp; Prisma)</li>
+                <li>Multi-Gateway Payments (Stripe / PayPal / OnePay)</li>
+                <li>PostgreSQL, MySQL 8 &amp; Real-Time Feeds</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 3: AI Video Creation & Social Media -->
+        <div class="service-panel">
+          <div class="panel-dual-grid">
+            <article class="capability-card spotlight-card" data-jump-cat="ai-video-creation">
+              <div class="cap-card-top">
+                <span class="cap-num">05</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">AI VIDEO CREATION</h3>
+              <p class="panel-card-desc">Generative AI video production pipelines, personalized custom video greeting storefronts, and Sinhala-native AI video creator workflows.</p>
+              <ul class="panel-features">
+                <li>Personalized AI &amp; Custom Video Storefronts</li>
+                <li>Creator AI Video Workflows &amp; Training LMS</li>
+                <li>Automated Media Pipelines &amp; Keepsake Exports</li>
+              </ul>
+            </article>
+
+            <article class="capability-card spotlight-card" data-jump-cat="social-media">
+              <div class="cap-card-top">
+                <span class="cap-num">06</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">SOCIAL MEDIA</h3>
+              <p class="panel-card-desc">Creator monetization ecosystems engineered for Facebook, TikTok UK setups, YouTube learning libraries, and community-driven digital commerce.</p>
+              <ul class="panel-features">
+                <li>Facebook &amp; TikTok Monetization Systems</li>
+                <li>High-Velocity YouTube Video Learning Hubs</li>
+                <li>Community Retention &amp; Viral Conversion Funnels</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 4: SEO & GEO -->
+        <div class="service-panel">
+          <div class="panel-dual-grid">
+            <article class="capability-card spotlight-card" data-jump-cat="seo">
+              <div class="cap-card-top">
+                <span class="cap-num">07</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">SEO</h3>
+              <p class="panel-card-desc">Technical search engineering built directly into the codebase — automated XML sitemaps, semantic structure, Core Web Vitals, and organic authority.</p>
+              <ul class="panel-features">
+                <li>Automated Spatie &amp; Dynamic Meta Engines</li>
+                <li>Core Web Vitals &amp; Zero-Bloat Architecture</li>
+                <li>High-Intent Commercial Landing Architecture</li>
+              </ul>
+            </article>
+
+            <article class="capability-card spotlight-card" data-jump-cat="geo">
+              <div class="cap-card-top">
+                <span class="cap-num">08</span>
+                <span class="cap-arrow">↗</span>
+              </div>
+              <h3 class="panel-card-title">GEO</h3>
+              <p class="panel-card-desc">Generative Engine Optimization and regional multi-market discovery crafted for AI search citation and Dubai, UAE &amp; Sri Lanka dominance.</p>
+              <ul class="panel-features">
+                <li>AI-Ready Structured Content &amp; Entity Clarity</li>
+                <li>Multi-Region `hreflang` &amp; Localized Hubs</li>
+                <li>Dubai / UAE &amp; Sri Lanka Geo-Targeted Pages</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Kinetic Infinite Discipline Marquee & Animated Metrics Ribbon -->
+    <div class="kinetic-marquee-band" aria-label="Core Disciplines">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <button type="button" class="marquee-item" data-jump-cat="website">WEBSITE</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="apps">APPS</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="automations">AUTOMATIONS</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="systems">SYSTEMS</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="ai-video-creation">AI VIDEO CREATION</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="social-media">SOCIAL MEDIA</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="seo">SEO</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="geo">GEO</button><span class="marquee-star">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <button type="button" class="marquee-item" data-jump-cat="website" tabindex="-1">WEBSITE</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="apps" tabindex="-1">APPS</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="automations" tabindex="-1">AUTOMATIONS</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="systems" tabindex="-1">SYSTEMS</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="ai-video-creation" tabindex="-1">AI VIDEO CREATION</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="social-media" tabindex="-1">SOCIAL MEDIA</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="seo" tabindex="-1">SEO</button><span class="marquee-star">✦</span>
+          <button type="button" class="marquee-item" data-jump-cat="geo" tabindex="-1">GEO</button><span class="marquee-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portfolio Section (Filterable GitHub Products Showcase) -->
+    <section id="portfolio" class="portfolio-section">
+      <div class="portfolio-container">
+        
+        <!-- Animated Studio Metrics Strip -->
+        <div class="studio-metrics-strip">
+          <div class="studio-metric-card spotlight-card">
+            <span class="metric-value count-up" data-target="7" data-pad="true">00</span>
+            <span class="metric-label">SHIPPED PRODUCTS</span>
+          </div>
+          <div class="studio-metric-card spotlight-card">
+            <span class="metric-value count-up" data-target="8" data-pad="true">00</span>
+            <span class="metric-label">CORE DISCIPLINES</span>
+          </div>
+          <div class="studio-metric-card spotlight-card">
+            <span class="metric-value count-up" data-target="40" data-suffix="+">0</span>
+            <span class="metric-label">TECHNOLOGIES</span>
+          </div>
+          <div class="studio-metric-card spotlight-card">
+            <span class="metric-value">LIVE</span>
+            <span class="metric-label">PRODUCTION DEMOS</span>
+          </div>
+        </div>
+
+        <div class="portfolio-header">
+          <div class="portfolio-header-left">
+            <span class="section-label">03 / SHIPPED PRODUCTS</span>
+            <h2 class="portfolio-title kinetic-heading">PRODUCT PORTFOLIO</h2>
+          </div>
+          <div class="portfolio-header-right">
+            <p class="portfolio-intro-copy">
+              Production software, AI video platforms, quantitative automation engines, and SEO/GEO commercial builds engineered and shipped across global markets.
+            </p>
+            <a href="https://github.com/deechandee" target="_blank" rel="noopener noreferrer" class="github-profile-pill magnetic-btn btn-hover-trigger">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GITHUB.COM/DEECHANDEE</span>
+              <span class="pill-ext">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar-wrapper">
+          <div class="category-filter-bar" id="category-filter-bar" role="tablist" aria-label="Filter products by category">
+            <!-- Dynamically populated from projects-data.js -->
+          </div>
+          <div class="filter-active-meta" id="filter-active-meta">
+            Showing <strong id="visible-count">7</strong> of <strong>7</strong> products
+          </div>
+        </div>
+
+        <!-- Product Showcase Grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Dynamically rendered from projects-data.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Tech Stack Matrix Section -->
+    <section id="tech-stack" class="tech-section">
+      <div class="tech-container">
+        <div class="tech-header">
+          <span class="section-label">04 / ENGINEERING ARSENAL</span>
+          <h2 class="tech-title kinetic-heading">TECH STACK &amp;<br><span class="accent-text">ARCHITECTURE</span></h2>
+          <p class="tech-subtitle">Battle-tested frameworks, databases, AI pipelines, and cloud tooling powering every production build across our portfolio.</p>
+        </div>
+
+        <div class="tech-pillars-grid" id="tech-pillars-grid">
+          <!-- Dynamically rendered from projects-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Push spacer to let the footer reveal itself correctly on desktop -->
+    <div class="footer-spacer"></div>
+
+  </div> <!-- End Scroll Wrapper -->
+
+  <!-- Project Detail Inspector Modal -->
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="project-modal-backdrop" id="modal-backdrop"></div>
+    <div class="project-modal-panel" id="modal-panel">
+      <button type="button" class="modal-close-btn btn-hover-trigger" id="modal-close-btn" aria-label="Close project details">
+        <span>CLOSE</span>
+        <span class="close-x">✕</span>
+      </button>
+
+      <div class="modal-scroll-area" id="modal-scroll-area">
+        <div class="modal-hero-visual">
+          <img src="" alt="" id="modal-image" class="modal-img">
+          <div class="modal-hero-overlay">
+            <span class="project-status-badge" id="modal-status"></span>
+            <span class="modal-index-year" id="modal-index-year"></span>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-categories" id="modal-categories"></div>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-subtitle" id="modal-subtitle"></p>
+          <p class="modal-summary" id="modal-summary"></p>
+
+          <div class="modal-actions" id="modal-actions"></div>
+
+          <div class="modal-divider"></div>
+
+          <div class="modal-two-col">
+            <div class="modal-col">
+              <h4 class="modal-section-heading">KEY ENGINEERED CAPABILITIES</h4>
+              <ul class="modal-highlights" id="modal-highlights"></ul>
+            </div>
+
+            <div class="modal-col">
+              <h4 class="modal-section-heading">ARCHITECTURE &amp; TECH STACK</h4>
+              <div class="modal-arch-groups" id="modal-arch-groups"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grand Finale Footer Section (Curtain Reveal) -->
+  <footer id="footer" class="footer-section">
+    <div class="footer-background-glow"></div>
+    <div class="footer-container">
+      <div class="footer-cta">
+        <span class="section-label">05 / START YOUR BUILD</span>
+        <h2 class="footer-title">ENGINEER<br>YOUR EDGE.<br>BUILD WITH TAS.</h2>
+        <div class="footer-cta-row">
+          <a href="mailto:apex@tas.agency" class="footer-mail btn-hover-trigger">APEX@TAS.AGENCY</a>
+          <a href="https://github.com/deechandee" target="_blank" rel="noopener noreferrer" class="footer-gh-cta magnetic-btn btn-hover-trigger">VIEW GITHUB ↗</a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="footer-col">
+          <h4>DISCIPLINES</h4>
+          <p>Website · Apps · Automations · Systems · AI Video Creation · Social Media · SEO · GEO</p>
+        </div>
+        <div class="footer-col">
+          <h4>CONNECT</h4>
+          <div class="footer-social-links">
+            <a href="https://github.com/deechandee" target="_blank" rel="noopener noreferrer" class="btn-hover-trigger">GITHUB</a>
+            <a href="#portfolio" class="btn-hover-trigger footer-scroll-link">PORTFOLIO</a>
+            <a href="#tech-stack" class="btn-hover-trigger footer-scroll-link">TECH STACK</a>
+          </div>
+        </div>
+        <div class="footer-col footer-copyright">
+          <p>© 2026 TAS STUDIO. ALL RIGHTS RESERVED. ENGINEERED FOR SUPREMACY.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP & ScrollTrigger & Lenis Libraries via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.36/dist/lenis.min.js"></script>
+  
+  <!-- Portfolio Data & Main Application Script -->
+  <script src="projects-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
