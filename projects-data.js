@@ -1,7 +1,7 @@
 /* ==========================================================================
    TAS PORTFOLIO - PRODUCT CATALOG & TECHNICAL ARCHITECTURE DATA
-   Source: Verified GitHub Portfolio (@deechandee) — excluding ad-sl-today
-   Order: AiGate Academy placed last (#07) per user preference
+   Includes: TaxSir.lk + Verified GitHub Portfolio (@deechandee, excl. ad-sl-today)
+   Order: TaxSir.lk featured #01; AiGate Academy placed last (#08)
    ========================================================================== */
 
 window.TAS_CATEGORIES = [
@@ -62,8 +62,49 @@ window.TAS_CATEGORIES = [
 
 window.TAS_PRODUCTS = [
   {
-    id: 'alrnan-website',
+    id: 'taxsir-lk',
     number: '01',
+    title: 'TaxSir.lk',
+    subtitle: 'Sri Lanka’s Trilingual Income Tax Assistant & RAMIS Filing PWA',
+    year: '2026',
+    status: 'LIVE SITE',
+    visibility: 'live',
+    image: 'assets/project-taxsir.png',
+    fallbackImage: 'neural_optimization.png',
+    liveUrl: 'https://taxsir.lk',
+    liveLabel: 'VISIT TAXSIR.LK ↗',
+    githubUrl: null,
+    badgeNote: '🇱🇰 LIVE PRODUCTION PWA',
+    categories: ['website', 'apps', 'systems', 'seo', 'geo'],
+    summary:
+      'Production trilingual (සිංහල / தமிழ் / English) income tax platform for Sri Lanka featuring a 2-minute filing eligibility checker, slab tax calculator, RAMIS self-filing guide, and live gazettes hub.',
+    highlights: [
+      'Interactive 2-minute filing eligibility assessment explaining exact Sri Lankan IRD rules and exemptions in Sinhala, Tamil, and English.',
+      'Real-time Income Tax Slab Calculator breaking down tax payable by bracket, deductions already paid, and remaining balance or refund.',
+      'Screen-by-screen IRD RAMIS self-filing walkthrough, personalized document checklist, live Tax Calendar, and curated Tax Gazettes & IRD Notices feed.',
+      'Engineered on Next.js with Turbopack, installable Progressive Web App (PWA) manifest, and regional `hreflang` (`si_LK`, `ta_LK`, `en_LK`) SEO & GEO architecture.'
+    ],
+    techStack: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Turbopack',
+      'Tailwind CSS',
+      'PWA Manifest',
+      'i18n (SI / TA / EN)',
+      'Tax Slab Engine',
+      'Technical SEO',
+      'GEO (hreflang LK)'
+    ],
+    architecture: {
+      frontend: ['Next.js (App Router)', 'React', 'TypeScript', 'Turbopack', 'Tailwind CSS', 'Installable PWA'],
+      backend: ['Rule-Based Tax Eligibility Engine', 'Sri Lanka Tax Slab Calculator', 'Gazette & IRD Notice Publishing System'],
+      dataAndOps: ['Trilingual i18n (SI / TA / EN)', 'hreflang SEO & GEO', 'Custom OpenGraph Generator', 'Live .lk Production Hosting']
+    }
+  },
+  {
+    id: 'alrnan-website',
+    number: '02',
     title: 'ALRNAN Gold & Silver',
     subtitle: 'Bilingual EN/AR Bullion Storefront, Live Pricing & Mobile API',
     year: '2026',
@@ -102,7 +143,7 @@ window.TAS_PRODUCTS = [
   },
   {
     id: 'foundy',
-    number: '02',
+    number: '03',
     title: 'Foundy Sri Lanka',
     subtitle: 'Trilingual Community Lost & Found Map Web Application',
     year: '2026',
@@ -141,7 +182,7 @@ window.TAS_PRODUCTS = [
   },
   {
     id: 'xauusd-slst-signal-engine',
-    number: '03',
+    number: '04',
     title: 'XAUUSD Signal Engine',
     subtitle: 'Autonomous Quantitative Gold Research & Killzone Bot',
     year: '2026',
@@ -180,7 +221,7 @@ window.TAS_PRODUCTS = [
   },
   {
     id: 'secret-santa',
-    number: '04',
+    number: '05',
     title: 'Secret Santa Studio',
     subtitle: 'Personalized Santa Video Greetings & Bilingual CMS',
     year: '2026',
@@ -219,7 +260,7 @@ window.TAS_PRODUCTS = [
   },
   {
     id: 'hiru-handmade',
-    number: '05',
+    number: '06',
     title: 'Hiru Handmade Studio',
     subtitle: 'Crochet Video Learning Hub & Automated PDF Pattern Shop',
     year: '2026',
@@ -258,7 +299,7 @@ window.TAS_PRODUCTS = [
   },
   {
     id: 'gleam-star-trading',
-    number: '06',
+    number: '07',
     title: 'Gleam Star Trading',
     subtitle: 'Dubai & UAE GEO-Targeted Corporate B2B Platform',
     year: '2026',
@@ -295,7 +336,7 @@ window.TAS_PRODUCTS = [
   },
   {
     id: 'aigate-academy',
-    number: '07',
+    number: '08',
     title: 'AiGate Academy',
     subtitle: 'Full-Stack LMS for AI Video Creation & Social Monetization',
     year: '2026',
@@ -340,26 +381,26 @@ window.TAS_TECH_PILLARS = [
   {
     index: '01',
     title: 'FRONTEND & MOTION',
-    desc: 'Pixel-exact interfaces, 3D canvases, and fluid 60fps interaction design.',
+    desc: 'Pixel-exact interfaces, 3D canvases, PWAs, and fluid 60fps interaction design.',
     items: [
       'React 18 / 19',
-      'Next.js (App Router)',
+      'Next.js + Turbopack',
       'TypeScript',
       'Tailwind CSS 4',
       'Vite 8',
+      'PWA Manifest',
       'GSAP + ScrollTrigger',
       'Lenis Smooth Scroll',
       'Framer Motion',
       'Spline 3D',
       'Alpine.js',
-      'Leaflet Maps',
-      'HTML5 / CSS3'
+      'Leaflet Maps'
     ]
   },
   {
     index: '02',
     title: 'BACKEND & SYSTEMS',
-    desc: 'Resilient APIs, RBAC control planes, and high-throughput business logic.',
+    desc: 'Resilient APIs, RBAC control planes, tax engines, and high-throughput logic.',
     items: [
       'Node.js',
       'Express 5',

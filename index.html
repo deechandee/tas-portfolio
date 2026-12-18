@@ -49,13 +49,13 @@
     <a href="#hero" class="logo" aria-label="TAS Home">TAS<span class="logo-dot">.</span></a>
     <nav class="nav-links" aria-label="Primary Navigation">
       <a href="#hero" class="nav-link">ORIGIN</a>
-      <a href="#story" class="nav-link">AUTHORITY</a>
       <a href="#services" class="nav-link">CAPABILITIES</a>
       <a href="#portfolio" class="nav-link">PORTFOLIO</a>
       <a href="#tech-stack" class="nav-link">TECH STACK</a>
+      <a href="#contact" class="nav-link">INQUIRY</a>
     </nav>
     <div class="header-actions">
-      <a href="#portfolio" class="cta-btn magnetic-btn">EXPLORE WORK</a>
+      <a href="#contact" class="cta-btn magnetic-btn">START PROJECT</a>
       <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span>
         <span></span>
@@ -71,7 +71,8 @@
       <a href="#services" class="mobile-nav-link">02 / CAPABILITIES</a>
       <a href="#portfolio" class="mobile-nav-link">03 / PORTFOLIO</a>
       <a href="#tech-stack" class="mobile-nav-link">04 / TECH STACK</a>
-      <a href="#footer" class="mobile-nav-link">05 / CONTACT</a>
+      <a href="#contact" class="mobile-nav-link">05 / INQUIRY</a>
+      <a href="#footer" class="mobile-nav-link">06 / CONTACT</a>
     </div>
   </div>
 
@@ -369,7 +370,7 @@
         <!-- Animated Studio Metrics Strip -->
         <div class="studio-metrics-strip">
           <div class="studio-metric-card spotlight-card">
-            <span class="metric-value count-up" data-target="7" data-pad="true">00</span>
+            <span class="metric-value count-up" data-target="8" data-pad="true">00</span>
             <span class="metric-label">SHIPPED PRODUCTS</span>
           </div>
           <div class="studio-metric-card spotlight-card">
@@ -411,7 +412,7 @@
             <!-- Dynamically populated from projects-data.js -->
           </div>
           <div class="filter-active-meta" id="filter-active-meta">
-            Showing <strong id="visible-count">7</strong> of <strong>7</strong> products
+            Showing <strong id="visible-count">8</strong> of <strong id="total-count">8</strong> products
           </div>
         </div>
 
@@ -438,8 +439,184 @@
       </div>
     </section>
 
-    <!-- Push spacer to let the footer reveal itself correctly on desktop -->
-    <div class="footer-spacer"></div>
+    <!-- Project Inquiry Section -->
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <div class="contact-grid">
+          <!-- Left: Contact Pitch & Direct Channels -->
+          <div class="contact-info-col">
+            <span class="section-label">05 / PROJECT INQUIRY</span>
+            <h2 class="contact-title kinetic-heading">LET'S BUILD<br><span class="accent-text">YOUR EDGE.</span></h2>
+            <p class="contact-lead">
+              Have a website, full-stack app, AI video workflow, automation bot, or SEO/GEO growth project in mind? Send your brief and we’ll respond rapidly with architecture, timeline, and a tailored quote.
+            </p>
+
+            <div class="direct-contact-cards">
+              <div class="contact-channel-card spotlight-card">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label">CALL / WHATSAPP</span>
+                  <a href="tel:+94768977754" class="channel-value btn-hover-trigger">+94 76 897 7754</a>
+                </div>
+                <a href="https://wa.me/94768977754" target="_blank" rel="noopener noreferrer" class="channel-action-pill btn-hover-trigger">WHATSAPP ↗</a>
+              </div>
+
+              <div class="contact-channel-card spotlight-card">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label">DIRECT EMAIL</span>
+                  <a href="mailto:tasaisolitions@gmail.com" class="channel-value btn-hover-trigger">tasaisolitions@gmail.com</a>
+                </div>
+                <button type="button" class="channel-action-pill btn-hover-trigger" id="copy-email-btn" data-copy="tasaisolitions@gmail.com">COPY</button>
+              </div>
+            </div>
+
+            <div class="contact-availability">
+              <span class="status-pulse"></span>
+              <span>AVAILABLE FOR NEW CLIENT BUILDS · RESPONSE WITHIN 24H</span>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Inquiry Form -->
+          <div class="inquiry-form-card spotlight-card">
+            <div class="form-card-head">
+              <span class="form-head-tag">PROJECT BRIEF</span>
+              <span class="form-head-step">DIRECT TO TAS STUDIO</span>
+            </div>
+
+            <form id="inquiry-form" class="inquiry-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-field">
+                  <label for="inq-name">YOUR NAME *</label>
+                  <input type="text" id="inq-name" name="name" placeholder="e.g. Kasun Perera" required autocomplete="name">
+                </div>
+                <div class="form-field">
+                  <label for="inq-email">EMAIL ADDRESS *</label>
+                  <input type="email" id="inq-email" name="email" placeholder="you@company.com" required autocomplete="email">
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-field">
+                  <label for="inq-phone">PHONE / WHATSAPP</label>
+                  <input type="tel" id="inq-phone" name="phone" placeholder="+94 7X XXX XXXX" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                  <label for="inq-budget">PROJECT SCOPE</label>
+                  <select id="inq-budget" name="scope">
+                    <option value="Starter / MVP Build">Starter / MVP Build</option>
+                    <option value="Full-Stack Platform / System" selected>Full-Stack Platform / System</option>
+                    <option value="AI Video &amp; Social Growth">AI Video &amp; Social Growth</option>
+                    <option value="SEO &amp; GEO Optimization">SEO &amp; GEO Optimization</option>
+                    <option value="Custom Enterprise Consultation">Custom Enterprise Consultation</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label>SELECT CATEGORIES</label>
+                <div class="inquiry-cat-chips" id="inquiry-cat-chips" role="group" aria-label="Select project categories">
+                  <button type="button" class="inq-chip active" data-value="Website">Website</button>
+                  <button type="button" class="inq-chip" data-value="Apps">Apps</button>
+                  <button type="button" class="inq-chip" data-value="Automations">Automations</button>
+                  <button type="button" class="inq-chip" data-value="Systems">Systems</button>
+                  <button type="button" class="inq-chip" data-value="AI Video Creation">AI Video Creation</button>
+                  <button type="button" class="inq-chip" data-value="Social Media">Social Media</button>
+                  <button type="button" class="inq-chip" data-value="SEO">SEO</button>
+                  <button type="button" class="inq-chip" data-value="GEO">GEO</button>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="inq-message">PROJECT DETAILS *</label>
+                <textarea id="inq-message" name="message" rows="4" placeholder="Tell us about your goals, target audience, timeline, or features you need..." required></textarea>
+              </div>
+
+              <div class="form-feedback" id="inquiry-feedback" role="status" aria-live="polite"></div>
+
+              <div class="form-actions-row">
+                <button type="submit" class="form-submit-btn magnetic-btn btn-hover-trigger" id="inquiry-submit-btn">
+                  <span>SEND INQUIRY</span>
+                  <span class="btn-arrow">→</span>
+                </button>
+                <button type="button" class="form-wa-btn btn-hover-trigger" id="inquiry-wa-btn">
+                  <span>SEND VIA WHATSAPP ↗</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grand Finale Studio Footer -->
+    <footer id="footer" class="footer-section">
+      <div class="footer-background-glow"></div>
+      <div class="footer-container">
+        <div class="footer-top-grid">
+          <div class="footer-brand-col">
+            <a href="#hero" class="footer-logo">TAS<span class="logo-dot">.</span></a>
+            <p class="footer-brand-desc">
+              Digital Product Studio &amp; Growth Engineering. Building high-converting Websites, Full-Stack Apps, Autonomous Systems, AI Video Pipelines, Social Media Engines, SEO &amp; GEO Dominance.
+            </p>
+            <div class="footer-quick-contacts">
+              <a href="tel:+94768977754" class="footer-contact-pill btn-hover-trigger">+94 76 897 7754</a>
+              <a href="mailto:tasaisolitions@gmail.com" class="footer-contact-pill btn-hover-trigger">tasaisolitions@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>NAVIGATION</h4>
+            <ul class="footer-nav-list">
+              <li><a href="#hero" class="footer-scroll-link btn-hover-trigger">Origin</a></li>
+              <li><a href="#services" class="footer-scroll-link btn-hover-trigger">Capabilities</a></li>
+              <li><a href="#portfolio" class="footer-scroll-link btn-hover-trigger">Portfolio (08)</a></li>
+              <li><a href="#tech-stack" class="footer-scroll-link btn-hover-trigger">Tech Stack</a></li>
+              <li><a href="#contact" class="footer-scroll-link btn-hover-trigger">Project Inquiry</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>DISCIPLINES</h4>
+            <ul class="footer-nav-list footer-disciplines-list">
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="website">Website</button></li>
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="apps">Apps</button></li>
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="automations">Automations</button></li>
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="systems">Systems</button></li>
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="ai-video-creation">AI Video Creation</button></li>
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="social-media">Social Media</button></li>
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="seo">SEO</button></li>
+              <li><button type="button" class="footer-cat-link btn-hover-trigger" data-jump-cat="geo">GEO</button></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>CONNECT DIRECTLY</h4>
+            <ul class="footer-nav-list">
+              <li><a href="tel:+94768977754" class="btn-hover-trigger">Call: +94 76 897 7754</a></li>
+              <li><a href="https://wa.me/94768977754" target="_blank" rel="noopener noreferrer" class="btn-hover-trigger">WhatsApp Chat ↗</a></li>
+              <li><a href="mailto:tasaisolitions@gmail.com" class="btn-hover-trigger">tasaisolitions@gmail.com</a></li>
+              <li><a href="https://github.com/deechandee" target="_blank" rel="noopener noreferrer" class="btn-hover-trigger">GitHub (@deechandee) ↗</a></li>
+              <li><a href="https://taxsir.lk" target="_blank" rel="noopener noreferrer" class="btn-hover-trigger">TaxSir.lk Live ↗</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 TAS STUDIO. ALL RIGHTS RESERVED. ENGINEERED FOR SUPREMACY.</p>
+          <a href="#hero" class="back-to-top-btn footer-scroll-link btn-hover-trigger">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </footer>
 
   </div> <!-- End Scroll Wrapper -->
 
@@ -486,39 +663,6 @@
       </div>
     </div>
   </div>
-
-  <!-- Grand Finale Footer Section (Curtain Reveal) -->
-  <footer id="footer" class="footer-section">
-    <div class="footer-background-glow"></div>
-    <div class="footer-container">
-      <div class="footer-cta">
-        <span class="section-label">05 / START YOUR BUILD</span>
-        <h2 class="footer-title">ENGINEER<br>YOUR EDGE.<br>BUILD WITH TAS.</h2>
-        <div class="footer-cta-row">
-          <a href="mailto:apex@tas.agency" class="footer-mail btn-hover-trigger">APEX@TAS.AGENCY</a>
-          <a href="https://github.com/deechandee" target="_blank" rel="noopener noreferrer" class="footer-gh-cta magnetic-btn btn-hover-trigger">VIEW GITHUB ↗</a>
-        </div>
-      </div>
-      
-      <div class="footer-bottom">
-        <div class="footer-col">
-          <h4>DISCIPLINES</h4>
-          <p>Website · Apps · Automations · Systems · AI Video Creation · Social Media · SEO · GEO</p>
-        </div>
-        <div class="footer-col">
-          <h4>CONNECT</h4>
-          <div class="footer-social-links">
-            <a href="https://github.com/deechandee" target="_blank" rel="noopener noreferrer" class="btn-hover-trigger">GITHUB</a>
-            <a href="#portfolio" class="btn-hover-trigger footer-scroll-link">PORTFOLIO</a>
-            <a href="#tech-stack" class="btn-hover-trigger footer-scroll-link">TECH STACK</a>
-          </div>
-        </div>
-        <div class="footer-col footer-copyright">
-          <p>© 2026 TAS STUDIO. ALL RIGHTS RESERVED. ENGINEERED FOR SUPREMACY.</p>
-        </div>
-      </div>
-    </div>
-  </footer>
 
   <!-- GSAP & ScrollTrigger & Lenis Libraries via CDN -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>

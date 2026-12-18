@@ -112,7 +112,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const filterBarEl = document.getElementById('category-filter-bar');
   const portfolioGridEl = document.getElementById('portfolio-grid');
   const visibleCountEl = document.getElementById('visible-count');
+  const totalCountEl = document.getElementById('total-count');
   const techPillarsGridEl = document.getElementById('tech-pillars-grid');
+
+  if (totalCountEl) {
+    totalCountEl.textContent = String(PRODUCTS.length);
+  }
 
   function getCategoryCount(catId) {
     if (catId === 'all') return PRODUCTS.length;
@@ -162,13 +167,14 @@ document.addEventListener('DOMContentLoaded', () => {
       visibleStack.map((tech) => `<span class="tech-chip">${tech}</span>`).join('') +
       (remainingCount > 0 ? `<span class="tech-chip tech-chip-more">+${remainingCount}</span>` : '');
 
+    const liveBtnLabel = product.liveLabel || 'LIVE DEMO ↗';
     const liveBtnHTML = product.liveUrl
-      ? `<a href="${product.liveUrl}" target="_blank" rel="noopener noreferrer" class="card-btn card-btn-outline btn-hover-trigger" data-stop-modal="true">LIVE DEMO ↗</a>`
+      ? `<a href="${product.liveUrl}" target="_blank" rel="noopener noreferrer" class="card-btn card-btn-outline btn-hover-trigger" data-stop-modal="true">${liveBtnLabel}</a>`
       : '';
 
     const githubBtnHTML = product.githubUrl
       ? `<a href="${product.githubUrl}" target="_blank" rel="noopener noreferrer" class="card-btn card-btn-ghost btn-hover-trigger" data-stop-modal="true">GITHUB</a>`
-      : `<span class="private-lock-tag">🔒 PRIVATE CLIENT BUILD</span>`;
+      : `<span class="private-lock-tag">${product.badgeNote || '🔒 PRIVATE CLIENT BUILD'}</span>`;
 
     return `
       <article
@@ -389,7 +395,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const actions = [];
     if (product.liveUrl) {
       actions.push(
-        `<a href="${product.liveUrl}" target="_blank" rel="noopener noreferrer" class="card-btn card-btn-primary btn-hover-trigger">LAUNCH LIVE DEMO ↗</a>`
+        `<a href="${product.liveUrl}" target="_blank" rel="noopener noreferrer" class="card-btn card-btn-primary btn-hover-trigger">${product.liveLabel || 'LAUNCH LIVE DEMO ↗'}</a>`
       );
     }
     if (product.githubUrl) {
@@ -864,18 +870,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
         initWalkingSilhouette(servicesSection, servicesTrack);
       }
+    });
 
-      // Footer Curtain Reveal subtle parallax
-      gsap.from('.footer-container', {
-        yPercent: -14,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: '.footer-spacer',
-          start: 'top bottom',
-          end: 'bottom bottom',
-          scrub: true
-        }
-      });
+    /* ------------------------------------------------------------------------
+       8.4.5 PROJECT INQUIRY & FOOTER ENTRANCE REVEAL
+       ------------------------------------------------------------------------ */
+    gsap.from('.contact-info-col, .inquiry-form-card', {
+      y: 42,
+      opacity: 0,
+      duration: 0.85,
+      stagger: 0.14,
+      ease: 'power3.out',
+      scrollTrigger: {
+        trigger: '#contact',
+        start: 'top 80%',
+        once: true
+      }
     });
 
     /* ------------------------------------------------------------------------
@@ -1075,5 +1085,157 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     stopWalking();
+  }
+
+  /* --------------------------------------------------------------------------
+     10. Interactive Project Inquiry Form (Email + WhatsApp + Copy Email)
+     -------------------------------------------------------------------------- */
+  const inquiryForm = document.getElementById('inquiry-form');
+  const inquiryFeedback = document.getElementById('inquiry-feedback');
+  const inquirySubmitBtn = document.getElementById('inquiry-submit-btn');
+  const inquiryWaBtn = document.getElementById('inquiry-wa-btn');
+  const inquiryChipsWrap = document.getElementById('inquiry-cat-chips');
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+
+  const STUDIO_EMAIL = 'tasaisolitions@gmail.com';
+  const STUDIO_WHATSAPP = '94768977754';
+
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(STUDIO_EMAIL);
+        copyEmailBtn.textContent = 'COPIED ✓';
+        setTimeout(() => {
+          copyEmailBtn.textContent = 'COPY';
+        }, 2000);
+      } catch {
+        window.location.href = `mailto:${STUDIO_EMAIL}`;
+      }
+    });
+  }
+
+  if (inquiryChipsWrap) {
+    inquiryChipsWrap.addEventListener('click', (e) => {
+      const chip = e.target.closest('.inq-chip');
+      if (!chip) return;
+      chip.classList.toggle('active');
+    });
+  }
+
+  function getSelectedInquiryCategories() {
+    if (!inquiryChipsWrap) return [];
+    return Array.from(inquiryChipsWrap.querySelectorAll('.inq-chip.active')).map(
+      (btn) => btn.dataset.value || btn.textContent.trim()
+    );
+  }
+
+  function showFormFeedback(type, htmlMsg) {
+    if (!inquiryFeedback) return;
+    inquiryFeedback.className = `form-feedback show is-${type}`;
+    inquiryFeedback.innerHTML = htmlMsg;
+  }
+
+  function collectInquiryData() {
+    const name = (document.getElementById('inq-name')?.value || '').trim();
+    const email = (document.getElementById('inq-email')?.value || '').trim();
+    const phone = (document.getElementById('inq-phone')?.value || '').trim();
+    const scope = (document.getElementById('inq-budget')?.value || '').trim();
+    const message = (document.getElementById('inq-message')?.value || '').trim();
+    const categories = getSelectedInquiryCategories();
+    return { name, email, phone, scope, message, categories };
+  }
+
+  function buildInquirySummaryText(data) {
+    const cats = data.categories.length ? data.categories.join(', ') : 'General Inquiry';
+    return [
+      `Hello TAS Studio, I'd like to discuss a project:`,
+      ``,
+      `Name: ${data.name || 'Not provided'}`,
+      `Email: ${data.email || 'Not provided'}`,
+      `Phone/WhatsApp: ${data.phone || 'Not provided'}`,
+      `Categories: ${cats}`,
+      `Project Scope: ${data.scope}`,
+      ``,
+      `Project Brief:`,
+      data.message || '(Please reach out to discuss details)'
+    ].join('\n');
+  }
+
+  if (inquiryWaBtn) {
+    inquiryWaBtn.addEventListener('click', () => {
+      const data = collectInquiryData();
+      const text = encodeURIComponent(buildInquirySummaryText(data));
+      window.open(`https://wa.me/${STUDIO_WHATSAPP}?text=${text}`, '_blank', 'noopener,noreferrer');
+      showFormFeedback(
+        'success',
+        'Opening WhatsApp (+94 76 897 7754) with your project brief pre-filled!'
+      );
+    });
+  }
+
+  if (inquiryForm) {
+    inquiryForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = collectInquiryData();
+
+      if (!data.name || !data.email || !data.message) {
+        showFormFeedback('error', 'Please fill in your name, email address, and project details.');
+        return;
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+        showFormFeedback('error', 'Please enter a valid email address.');
+        return;
+      }
+
+      const cats = data.categories.length ? data.categories.join(', ') : 'General Inquiry';
+
+      if (inquirySubmitBtn) {
+        inquirySubmitBtn.disabled = true;
+        inquirySubmitBtn.querySelector('span').textContent = 'SENDING...';
+      }
+
+      try {
+        const res = await fetch(`https://formsubmit.co/ajax/${STUDIO_EMAIL}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify({
+            name: data.name,
+            email: data.email,
+            phone: data.phone || 'Not provided',
+            categories: cats,
+            scope: data.scope,
+            message: data.message,
+            _subject: `TAS Portfolio Inquiry — ${data.name} (${cats})`,
+            _template: 'table'
+          })
+        });
+
+        if (res.ok) {
+          showFormFeedback(
+            'success',
+            `Thank you, ${data.name}! Your inquiry has been sent directly to ${STUDIO_EMAIL}. We will reply within 24 hours.`
+          );
+          inquiryForm.reset();
+        } else {
+          throw new Error('Direct email gateway unavailable');
+        }
+      } catch {
+        const subject = encodeURIComponent(`TAS Portfolio Inquiry — ${data.name} (${cats})`);
+        const body = encodeURIComponent(buildInquirySummaryText(data));
+        showFormFeedback(
+          'info',
+          `Ready to deliver! <a href="mailto:${STUDIO_EMAIL}?subject=${subject}&body=${body}" style="color:#ffffff;text-decoration:underline;">Click here to send via your email app</a> or use the WhatsApp button below.`
+        );
+      } finally {
+        if (inquirySubmitBtn) {
+          inquirySubmitBtn.disabled = false;
+          inquirySubmitBtn.querySelector('span').textContent = 'SEND INQUIRY';
+        }
+      }
+    });
   }
 });
